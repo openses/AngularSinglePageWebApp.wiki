@@ -1,3 +1,3 @@
 The openses.org project aims to foster the sharing of information, share programming code, and collaboratively develop open source school management service APIs for schools of all sizes, and to complement school-management platforms provided by government agencies in an agile way to meet the specific needs of each school. The website openses.org serves as a collection of information and this github Repostitory as a social community developer network. Information articles and github pullrequests are welcome.
 ![overview_scool_ecosystems_v4.png](https://openses.org/openses-content/images/overview_scool_ecosystems_v4.png)
-![architecture_scool_ecosystems_v1.png](https://openses.org/openses-content/images/architecture_scool_ecosystems_v2.png)
+![architecture_scool_ecosystems_v1.png](https://openses.org/openses-content/images/architecture_scool_ecosystems_v1.png)
